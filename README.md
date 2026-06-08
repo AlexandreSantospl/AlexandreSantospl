@@ -1,8 +1,8 @@
 # Alexandre Duarte
 
-### Desenvolvedor de Software Full Stack
+### Desenvolvedor de Software
 
-Sou desenvolvedor Full Stack com atuação em aplicações web, mobile, back-end e integrações corporativas.
+Sou desenvolvedor atuação em aplicações web, mobile, back-end e integrações corporativas.
 
 Tenho experiência no desenvolvimento, implantação e evolução de sistemas usando tecnologias como **Angular, React, React Native, TypeScript, .NET, C#, NestJS, PostgreSQL, Docker e RavenDB**.
 
